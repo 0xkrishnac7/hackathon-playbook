@@ -1,0 +1,2 @@
+team,track,judge,problem (1-5),execution (1-5),use of stack (1-5),user experience (1-5),will keep building (1-5),total,feedback for team,conflict of interest (yes/no)
+[team name],[track],[judge],,,,,,=SUM(D2:H2),[one or two lines],no
